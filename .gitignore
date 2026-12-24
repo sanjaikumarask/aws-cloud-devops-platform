@@ -40,3 +40,18 @@ terraform.rc
 
 ansible.log
 ansible.log
+
+# DevOps infrastructure safety
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+tfplan
+crash.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
